@@ -1,0 +1,27 @@
+.max-w-600 {
+  max-width: 600px;
+}
+
+.w-250 {
+  width: 250px;
+}
+
+.flex-shrink-0 {
+  flex-shrink: 0;
+}
+
+/* matching bootstrap */
+
+.react-select__control {
+  min-height: 38px;
+  border-radius: 0.25rem;
+  border: 1px solid #ced4da;
+  box-shadow: none;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* border on left of icon */
+.react-select__indicator-separator {
+  display: none;
+}
+
